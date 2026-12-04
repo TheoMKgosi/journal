@@ -1,7 +1,10 @@
 {{ define "sidebar"}}
 <div style="padding: 2px;">
-  {{ range .Entries }}
-    <p>{{ .Title }}</p>
-  {{end}}
+  <h2>Journal History</h2>
+  <ul>
+    {{ range .Entries }}
+      <li><a href="/entry/{{ .ID }}">{{ .Title }}</a></li>
+    {{end}}
+    </ul>
 </div>
 {{end}}
