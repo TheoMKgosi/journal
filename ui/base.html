@@ -13,11 +13,11 @@
 <body style="margin: 0;">
   <div style="display: flex; height: 100vh; ">
     <div style="width: 200px; background-color: grey; ">
-      {{ template "sidebar"}}
+      {{ template "sidebar" .}}
     </div>
 
     <div style="padding: 8px;">
-      {{ template "entry"}}
+      {{ template "entry" .}}
     </div>
   </div>
 

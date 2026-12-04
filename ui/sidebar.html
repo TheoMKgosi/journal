@@ -1,5 +1,7 @@
 {{ define "sidebar"}}
 <div style="padding: 2px;">
-  <p>New Entry</p> 
+  {{ range .Entries }}
+    <p>{{ .Title }}</p>
+  {{end}}
 </div>
 {{end}}
