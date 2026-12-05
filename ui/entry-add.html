@@ -1,0 +1,8 @@
+{{ define "entry-add"}}
+<p>The main page for journals</p>
+<form style="display: flex; flex-direction: column; gap: 10px;" method="POST" action="/entry">
+  <input type="text" name="title" placeholder="Entry Title" />
+  <textarea rows="40" cols="100" name="content" placeholder="Write your entry here..."></textarea>
+  <button type="submit">Submit Entry</button>
+</form>
+{{end}}

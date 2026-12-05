@@ -1,8 +1,25 @@
 {{ define "entry"}}
-<p>The main page for journals</p>
-<form style="display: flex; flex-direction: column; gap: 10px;" method="POST" action="/entry">
-  <input type="text" name="title" placeholder="Entry Title" />
-  <textarea rows="40" cols="100" name="content" placeholder="Write your entry here..."></textarea>
-  <button type="submit">Submit Entry</button>
-</form>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link href="/static/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <a href="/">New Journal</a>
+  <a href="/entry/ai/{{ .Journal.ID }}">AI summary</a>
+  <div>
+    <h2>{{ .Journal.Title }}</h2>
+    <pre>{{ .Journal.Content }}</pre>
+  </div>
+  <br style="border: 1px;">
+  <h2>AI Summary</h2>
+  <pre>{{ .Summary}}</pre>
+</body>
+
+</html>
 {{end}}
